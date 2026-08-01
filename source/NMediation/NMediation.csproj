@@ -33,7 +33,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.3" />
-    <PackageReference Include="NMediation.Abstractions" Version="0.9.1" />
+    <PackageReference Include="NMediation.Abstractions" Version="0.9.3" />
   </ItemGroup>
 
 </Project>
